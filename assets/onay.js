@@ -1,7 +1,9 @@
 /* Ziyaret ölçümü için onay bandı.
    OpenReplay yalnızca ziyaretçi "Kabul et" derse başlar.
    Kurulum: OpenReplay > Preferences > Projects'teki proje anahtarını PROJE_ANAHTARI'na yaz.
-   Boş kaldıkça bant çıkmaz, hiçbir ölçüm yapılmaz. Tracker: @openreplay/tracker 20.0.1 (MIT), bu klasörde. */
+   Boş kaldıkça bant çıkmaz, hiçbir ölçüm yapılmaz. Tracker: @openreplay/tracker 19.0.7 (MIT), bu klasörde.
+   (OpenReplay Cloud oynatıcısı 19.0 sürümünde; 20.x kayıtları uyarı veriyordu.)
+   Linkteki ?k=... kaynağı (ör. ig07) oturuma 'kaynak' olayı ve metadata olarak eklenir. */
 {
   const PROJE_ANAHTARI = 'hsEJQQP61jZpUclAxUMC';
   const KEY = 'cbs-olcum-onayi';
@@ -16,7 +18,15 @@
     const s = document.createElement('script');
     s.src = new URL('openreplay-tracker.js', BASE).href;
     s.onload = () => {
-      try { new window.ORTracker({ projectKey: PROJE_ANAHTARI, respectDoNotTrack: true }).start() } catch (e) {}
+      try {
+        const t = new window.ORTracker({ projectKey: PROJE_ANAHTARI, respectDoNotTrack: true });
+        const k = (new URLSearchParams(location.search).get('k') || '').slice(0, 40);
+        Promise.resolve(t.start()).then(() => {
+          if (!k) return;
+          try { t.setMetadata('kaynak', k) } catch (e) {}
+          try { t.event('kaynak', { k: k }) } catch (e) {}
+        }).catch(() => {});
+      } catch (e) {}
     };
     document.head.appendChild(s);
   }
