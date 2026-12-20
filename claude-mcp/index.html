@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Claude MCP nasıl kullanılır: Excel, Gmail, Drive, Chrome</title>
+<link rel="icon" href="../assets/kalp.png">
+<meta name="description" content="Telefondan rahat okunan, adım adım ve ekran görüntülü Türkçe rehber: Claude ile Excel tablosu hazırlatmak, Google Drive dosyası okutmak, Gmail bağlayıp mail taslağı yazdırmak ve Claude in Chrome eklentisini kurmak. MCP ve bağlayıcılar basit dille.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#101522);--ink:light-dark(#191c24,#eef1f8);--soft:light-dark(#555c6e,#aab2c5);--line:light-dark(#e8eaf0,#273049);--sky:#1f6ff2;--sky2:#7fbcff;--yel:#ffd25a;--or:#ea580c;--chip:light-dark(#f2f5fb,#1a2236)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Poppins,system-ui,sans-serif;overflow-x:clip}
+main{max-width:680px;margin:0 auto;padding:28px 20px 64px}
+.brand{display:inline-flex;align-items:center;gap:8px;font:700 15px 'Pixelify Sans',monospace;color:var(--soft)}
+.brand img{width:28px;height:28px;image-rendering:pixelated;border:0;margin:0;border-radius:0}
+h1{font:700 clamp(34px,8.5vw,46px)/1.08 Poppins,sans-serif;letter-spacing:-.02em;margin:14px 0 14px}
+.lead{font-size:18px;margin:0 0 6px}
+.lead b{font-weight:600}
+.by{color:var(--soft);font-size:15px;margin:10px 0 22px}
+h2{font:700 25px/1.2 Poppins,sans-serif;margin:44px 0 14px;scroll-margin-top:16px}
+h3{font-size:19px;margin:28px 0 8px}
+p{margin:0 0 14px}
+figure{margin:0 0 14px;background:linear-gradient(160deg,var(--sky),var(--sky2));border-radius:18px;padding:14px 14px 16px}
+figure .lab{color:#dbe9ff;font-size:12px;font-weight:600;margin:0 0 2px}
+figure .ttl{color:#fff;font-weight:700;font-size:17px;line-height:1.3;margin:0 0 12px}
+figure img{display:block;width:100%;height:auto;border-radius:12px;background:#fff}
+figure.tall img{max-width:420px;margin:0 auto}
+figure.duo{display:grid;gap:10px}
+figure .sub{color:#fff;font-size:13px;font-weight:600;margin:6px 0 -4px}
+ul,ol{padding-left:22px;margin:0 0 16px}li{margin:0 0 8px}li b{font-weight:600}
+.need{background:var(--chip);border-radius:16px;padding:16px 18px 6px;margin:0 0 10px}
+.prompt{border:2px dashed var(--or);border-radius:16px;padding:16px 18px;font-weight:600;font-size:18px;margin:10px 0 12px}
+button{font:600 16px Poppins,sans-serif;background:var(--or);color:#fff;border:0;border-radius:99px;padding:12px 22px;min-height:44px;cursor:pointer;box-shadow:0 4px 0 #b44108}
+button:active{transform:translateY(2px);box-shadow:0 2px 0 #b44108}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--yel);outline-offset:3px}
+a{color:light-dark(#0b57d0,#9cc3ff);font-weight:600}
+code{font-family:ui-monospace,Menlo,Consolas,monospace;background:var(--chip);padding:2px 7px;border-radius:7px;overflow-wrap:anywhere;font-size:.92em}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px;padding:0;list-style:none}
+.toc li{margin:0}.toc a{display:block;background:var(--chip);color:var(--ink);text-decoration:none;border-radius:99px;padding:8px 14px;font-size:14px}
+hr{border:0;border-top:1px solid var(--line);margin:40px 0 0}
+details{border-top:1px solid var(--line);padding:12px 0}details:last-of-type{border-bottom:1px solid var(--line)}
+summary{font-weight:600;cursor:pointer;min-height:32px}
+details p{margin:8px 0 4px}
+.icons{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0 18px}
+.icons div{background:var(--chip);border-radius:16px;padding:14px;text-align:center;font-weight:600;font-size:15px}
+.icons img{width:72px;height:72px;image-rendering:pixelated;display:block;margin:0 auto 6px}
+.note{color:var(--soft);font-size:14px}
+.ok{margin-left:8px;font-weight:600}
+</style></head><body><main>
+<span class="brand"><img src="img/kalp.png" alt="">codebysel · Herkes için AI</span>
+<h1>Claude MCP nasıl kullanılır?</h1>
+<p class="lead">Claude'a <b>Excel</b> hazırlat, <b>Drive</b> dosyanı okut, <b>Gmail</b>'den mail taslağı yazdır, <b>Chrome</b>'da sekme açtır. Örneğimiz küçük bir butiğin sahibi Deniz.</p>
+<p class="by">Herkes için AI serisi · 8. video rehberi</p>
+
+<figure><p class="lab">Özet</p><p class="ttl">Claude sohbetin dışına çıkıp senin araçlarınla çalışabiliyor.</p><img src="img/00_hero.jpg" alt="Claude logosu ve altında Excel, Gmail, Drive, Chrome logoları, Bunun adı MCP yazısı" width="960" height="740"></figure>
+
+<ul class="toc"><li><a href="#excel">Excel</a></li><li><a href="#drive">Drive</a></li><li><a href="#gmail">Gmail</a></li><li><a href="#chrome">Chrome</a></li><li><a href="#sorular">Sorular</a></li></ul>
+
+<h2>MCP ne demek?</h2>
+<figure><p class="lab">Kısaca</p><p class="ttl">MCP bir priz gibi: Claude'u Gmail'e, Drive'a, takvime bağlar.</p><img src="img/01_priz.jpg" alt="Ortada Claude, kablolarla Gmail, Drive ve Takvim'e bağlı. Altta: sadece gereken bilgi gider" width="960" height="720" loading="lazy"></figure>
+<p>Claude bağlı bir araca her şeyi okumak için girmez. O iş için gereken bilgiyi çeker, gerisine dokunmaz. Claude'da bu bağlantılara <b>bağlayıcı</b> (Connectors) deniyor.</p>
+
+<h2>Neler lazım?</h2>
+<div class="need"><ul>
+<li><b>Claude hesabı:</b> Excel, Gmail, Drive ve Takvim adımları <b>ücretsiz plan dahil</b> bütün planlarda var.</li>
+<li><b>Google hesabı:</b> Gmail ve Drive için.</li>
+<li><b>Chrome eklentisi için:</b> ücretli bir Claude planı (Pro ve üstü) ve bilgisayarda Google Chrome.</li>
+</ul></div>
+<p class="note">Claude kurulu değilse önce <a href="../claude-kurulum/">Claude kurulum rehberine</a> bak.</p>
+
+<h2 id="excel">1. Tek mesajla Excel tablosu</h2>
+<figure><p class="lab">Adım 1 · Excel</p><p class="ttl">Ne istediğini yaz, dosya hazır gelsin.</p><img src="img/02_excel.jpg" alt="Sohbette istek ve altında satislar_aralik.xlsx dosya kartı: Ürün, Adet, Fiyat, Toplam sütunlu tablo, İndir ve Drive'a kaydet butonları" width="960" height="730" loading="lazy"></figure>
+<p>Claude'a şunu yaz:</p>
+<div class="prompt" id="p1">Bu ayki satışlarımla ürün, adet, fiyat ve toplam sütunlu bir Excel tablosu hazırla.</div>
+<button type="button" data-copy="p1">Metni kopyala</button> <span class="ok" aria-live="polite"></span>
+<p style="margin-top:14px">Satışlarını mesaja yapıştırabilir ya da dosya olarak ekleyebilirsin. Hazır gelen dosyayı <b>indir</b> ya da Drive bağlıysa <b>Drive'a kaydet</b>. Dosya üretme özelliği kapalıysa: <b>Ayarlar › Capabilities</b> (Yetenekler) bölümünden aç.</p>
+
+<h2 id="drive">2. Drive dosyanı okut</h2>
+<figure><p class="lab">Adım 2 · Drive</p><p class="ttl">Mesaj kutusundaki artıya bas, "Add from Google Drive" de.</p><img src="img/03_drive.jpg" alt="Mesaj kutusunun artı menüsü açık, Add from Google Drive satırı turuncu çerçeveyle işaretli" width="960" height="730" loading="lazy"></figure>
+<ol>
+<li>Mesaj kutusunun solundaki <b>+</b> butonuna bas.</li>
+<li><b>Add from Google Drive</b> seç. İlk seferde Google hesabınla izin vermen istenir.</li>
+<li>Dosyanı seç ve isteğini yaz:</li>
+</ol>
+<div class="prompt" id="p2">Tedarikçi listemdeki fiyatları karşılaştır ve en uygun üç tedarikçiyi tabloyla göster.</div>
+<button type="button" data-copy="p2">Metni kopyala</button> <span class="ok" aria-live="polite"></span>
+
+<h2 id="gmail">3. Gmail'i bağla</h2>
+<figure><p class="lab">Adım 3 · Bağlan</p><p class="ttl">Gmail bağlayıcısı Google'ın kendisi tarafından yapıldı.</p><img src="img/04_gmail.jpg" alt="claude.com Gmail eklenti sayfası: Draft replies, summarize threads ve search your inbox yazısı, Add to Claude butonu işaretli" width="1200" height="640" loading="lazy"></figure>
+<ol>
+<li>Claude'da <b>Ayarlar › Bağlayıcılar</b> (Settings › Connectors) bölümüne gir.</li>
+<li>Listeden <b>Gmail</b>'i bul, <b>Bağlan</b> (Connect) de.</li>
+<li>Açılan Google ekranında hesabını seç ve izin ver.</li>
+</ol>
+<p class="note">Aynı şeyi tarayıcıdan da yapabilirsin: <code>claude.com/connectors</code> sayfasında Gmail'i aç, <b>Add to Claude</b> butonuna bas. Görüntü bu sayfadan, 20 Aralık 2026'da alındı.</p>
+
+<h2>4. Mail taslağı yazdır</h2>
+<figure><p class="lab">Adım 4 · Mail</p><p class="ttl">Claude önce taslağı gösterir. Sen onay vermeden mail gitmez.</p><img src="img/05_mail.jpg" alt="Sohbette mail isteği, altında Gmail taslak kartı: Kime Tedarikçi, Konu Sipariş onayı; altta Sen onay vermeden gitmez yazısı" width="960" height="730" loading="lazy"></figure>
+<div class="prompt" id="p3">Tedarikçime siparişi onaylayan kısa bir mail hazırla.</div>
+<button type="button" data-copy="p3">Metni kopyala</button> <span class="ok" aria-live="polite"></span>
+<p style="margin-top:14px">Claude gelen kutunda arayabilir, uzun yazışmaları özetleyebilir ve taslak yazabilir. Gönderme, yanıtlama ve iletme her seferinde senin onayını ister.</p>
+
+<h2 id="chrome">5. Claude in Chrome eklentisini kur</h2>
+<figure><p class="lab">Adım 5 · Chrome</p><p class="ttl">claude.com/chrome sayfasında "Add to Chrome" butonuna bas.</p><img src="img/06_chrome.jpg" alt="claude.com Claude in Chrome sayfası: A helping hand across all your tabs başlığı, Add to Chrome butonu işaretli, altında Available on all paid plans" width="1200" height="714" loading="lazy"></figure>
+<ol>
+<li>Chrome'da <code>claude.com/chrome</code> adresine git ve <b>Add to Chrome</b> butonuna bas. Chrome Web Mağazası açılır, orada da onayla.</li>
+<li>Claude hesabınla giriş yap.</li>
+<li>Sağ üstteki <b>yapboz</b> ikonuna bas, Claude'un yanındaki <b>raptiye</b> ile eklentiyi sabitle.</li>
+<li>Claude ikonuna basınca yan panel açılır. İstediğini oraya yaz.</li>
+</ol>
+
+<h2>6. Tarayıcıda iş yaptır</h2>
+<figure><p class="lab">Adım 6 · Yan panel</p><p class="ttl">Claude sekme açar, tıklar, form doldurur.</p><img src="img/07_yan_panel.jpg" alt="Solda kargo takip sayfası, sağda Claude yan paneli. Claude üç sipariş kodunu forma yazmış, durumları Yolda" width="960" height="570" loading="lazy"></figure>
+<div class="prompt" id="p4">Kargo sitesinde bu üç siparişin durumuna bak, tabloya yaz.</div>
+<button type="button" data-copy="p4">Metni kopyala</button> <span class="ok" aria-live="polite"></span>
+<figure style="margin-top:18px"><p class="lab">Bilmen gerekenler</p><p class="ttl">Ödeme ya da şifre gereken sayfalarda kontrolü sen al.</p><img src="img/08_dikkat.jpg" alt="Kart: ücretli planlarda var, ödeme ve şifre kontrolü sende, sadece Chrome, mobil yok" width="960" height="560" loading="lazy"></figure>
+<p class="note">Bu ekranlardaki çizimler temsilidir. Claude'un kendi ekranları hesap gerektirdiği için gerçek görüntüleri alınamadı, buton adları resmi yardım sayfasındaki adlardır.</p>
+
+<h2 id="sorular">Sık sorulanlar</h2>
+<details><summary>Ücretsiz planda neler var?</summary><p>Excel ve diğer dosyaları hazırlatmak, Gmail, Google Drive ve Google Takvim bağlayıcıları ücretsiz plan dahil bütün planlarda var. Chrome eklentisi sadece ücretli planlarda (Pro ve üstü).</p></details>
+<details><summary>Claude bütün maillerimi okuyor mu?</summary><p>Hayır. Sen bir şey istediğinde o iş için arama yapar ve gereken mailleri okur. Bağlantıyı istediğin zaman Ayarlar › Bağlayıcılar bölümünden kesebilirsin.</p></details>
+<details><summary>Mail benden habersiz gider mi?</summary><p>Hayır. Gönder, yanıtla ve ilet adımları senin onayını bekler.</p></details>
+<details><summary>Chrome eklentisi telefonda çalışır mı?</summary><p>Hayır. Şimdilik sadece bilgisayardaki Google Chrome'da çalışıyor.</p></details>
+<details><summary>Resmi yardım sayfası nerede?</summary><p><code>support.claude.com</code> adresinde "Google Workspace connectors" ve "Claude in Chrome" başlıklarını arat.</p></details>
+
+<h2>Serinin devamı</h2>
+<p>Sıradaki videoda ChatGPT'deki hafızanı Claude'a taşıyoruz.</p>
+<div class="icons">
+<div><img src="img/takip.png" alt="">Serinin devamı için takip et</div>
+<div><img src="img/gonder.png" alt="">İhtiyacı olan birine gönder</div>
+</div>
+
+<hr>
+<p class="note" style="margin-top:16px">Bilgiler 20 Aralık 2026'da <a href="https://claude.com/chrome">claude.com/chrome</a>, <a href="https://claude.com/connectors">claude.com/connectors</a> ve Claude yardım sayfasından kontrol edildi. Menü adları zamanla değişebilir.</p>
+<p class="note"><a href="../gizlilik.html">Gizlilik ve ölçüm</a> · <a href="#" id="tercih">Ölçüm tercihimi değiştir</a></p>
+</main>
+<script>{document.querySelectorAll('button[data-copy]').forEach(b=>{const o=b.nextElementSibling;
+b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(document.getElementById(b.dataset.copy).textContent);o.textContent='Kopyalandı'}catch(e){o.textContent='Metni seçip kopyalayabilirsin'}})});
+document.getElementById('tercih').addEventListener('click',e=>{e.preventDefault();window.olcumTercihiSifirla&&window.olcumTercihiSifirla()})}</script>
+<script src="../assets/onay.js"></script>
+</body></html>
