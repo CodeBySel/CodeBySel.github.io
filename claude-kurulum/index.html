@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Claude nasıl kurulur</title>
+<link rel="icon" href="../assets/kalp.png">
+<meta name="description" content="Telefondan rahat okunan, adım adım ve ekran görüntülü bir Türkçe kurulum rehberi: Claude'u Windows, Mac ve telefona kurmak, giriş yapmak ve ilk mesajı yazmak. Her adımda numaralı başlık, gerçek indirme sayfası görüntüsü ya da piksel illüstrasyon kartı ve kısa açıklama var. Notion tarzı rehber sayfası.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#101522);--ink:light-dark(#191c24,#eef1f8);--soft:light-dark(#555c6e,#aab2c5);--line:light-dark(#e8eaf0,#273049);--sky:#1f6ff2;--sky2:#7fbcff;--yel:#ffd25a;--or:#ea580c;--chip:light-dark(#f2f5fb,#1a2236)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Poppins,system-ui,sans-serif;overflow-x:clip}
+main{max-width:680px;margin:0 auto;padding:28px 20px 64px}
+.brand{display:inline-flex;align-items:center;gap:8px;font:700 15px 'Pixelify Sans',monospace;color:var(--soft)}
+.brand img{width:28px;height:28px;image-rendering:pixelated;border:0;margin:0;border-radius:0}
+h1{font:700 clamp(34px,8.5vw,46px)/1.08 Poppins,sans-serif;letter-spacing:-.02em;margin:14px 0 14px}
+.lead{font-size:18px;margin:0 0 6px}
+.lead b{font-weight:600}
+.by{color:var(--soft);font-size:15px;margin:10px 0 22px}
+h2{font:700 25px/1.2 Poppins,sans-serif;margin:44px 0 14px;scroll-margin-top:16px}
+h3{font-size:19px;margin:28px 0 8px}
+p{margin:0 0 14px}
+figure{margin:0 0 14px;background:linear-gradient(160deg,var(--sky),var(--sky2));border-radius:18px;padding:14px 14px 16px}
+figure .lab{color:#dbe9ff;font-size:12px;font-weight:600;margin:0 0 2px}
+figure .ttl{color:#fff;font-weight:700;font-size:17px;line-height:1.3;margin:0 0 12px}
+figure img{display:block;width:100%;height:auto;border-radius:12px;background:#fff}
+figure.tall img{max-width:420px;margin:0 auto}
+figure.duo{display:grid;gap:10px}
+figure .sub{color:#fff;font-size:13px;font-weight:600;margin:6px 0 -4px}
+ul,ol{padding-left:22px;margin:0 0 16px}li{margin:0 0 8px}li b{font-weight:600}
+.need{background:var(--chip);border-radius:16px;padding:16px 18px 6px;margin:0 0 10px}
+.prompt{border:2px dashed var(--or);border-radius:16px;padding:16px 18px;font-weight:600;font-size:18px;margin:10px 0 12px}
+button{font:600 16px Poppins,sans-serif;background:var(--or);color:#fff;border:0;border-radius:99px;padding:12px 22px;min-height:44px;cursor:pointer;box-shadow:0 4px 0 #b44108}
+button:active{transform:translateY(2px);box-shadow:0 2px 0 #b44108}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--yel);outline-offset:3px}
+a{color:light-dark(#0b57d0,#9cc3ff);font-weight:600}
+code{font-family:ui-monospace,Menlo,Consolas,monospace;background:var(--chip);padding:2px 7px;border-radius:7px;overflow-wrap:anywhere;font-size:.92em}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px;padding:0;list-style:none}
+.toc li{margin:0}.toc a{display:block;background:var(--chip);color:var(--ink);text-decoration:none;border-radius:99px;padding:8px 14px;font-size:14px}
+hr{border:0;border-top:1px solid var(--line);margin:40px 0 0}
+details{border-top:1px solid var(--line);padding:12px 0}details:last-of-type{border-bottom:1px solid var(--line)}
+summary{font-weight:600;cursor:pointer;min-height:32px}
+details p{margin:8px 0 4px}
+.icons{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0 18px}
+.icons div{background:var(--chip);border-radius:16px;padding:14px;text-align:center;font-weight:600;font-size:15px}
+.icons img{width:72px;height:72px;image-rendering:pixelated;display:block;margin:0 auto 6px}
+.note{color:var(--soft);font-size:14px}
+</style></head><body><main>
+<span class="brand"><img src="img/kalp.png" alt="">codebysel · Herkes için AI</span>
+<h1>Claude nasıl kurulur?</h1>
+<p class="lead">Bilgisayara ve telefona, <b>3 dakikada</b>. Aşağıdaki görüntüler Claude'un resmi indirme sayfasından, 19 Aralık 2026'da alındı. Her adımı sırayla yap, yeter.</p>
+<p class="by">Herkes için AI serisi · 7. video rehberi</p>
+
+<figure><p class="lab">Özet</p><p class="ttl">İndir, kur, giriş yap, ilk mesajını yaz.</p><img src="img/00_hero.jpg" alt="Claude logosu, Claude kurulumu yazısı ve rehberi anlatan kızıl saçlı piksel karakter" width="1200" height="800"></figure>
+
+<ul class="toc"><li><a href="#bilgisayar">Bilgisayar</a></li><li><a href="#telefon">Telefon</a></li><li><a href="#ilk-mesaj">İlk mesaj</a></li><li><a href="#sorular">Sorular</a></li></ul>
+
+<h2>Neler lazım?</h2>
+<div class="need"><ul>
+<li><b>Bilgisayar:</b> macOS 13 (Ventura) ve üstü, ya da Windows 10 ve üstü. Linux için beta sürüm var.</li>
+<li><b>Hesap:</b> ücretsiz açılıyor. Sohbet ücretsiz planda da var.</li>
+<li><b>Yaş:</b> 18 ve üstü olmalısın.</li>
+</ul></div>
+<p class="note">Hiçbir şey kurmadan denemek istersen tarayıcıdan <code>claude.ai</code> adresine girmen de yeterli.</p>
+
+<h2 id="bilgisayar">1. İndirme sayfasını aç</h2>
+<figure class="duo"><p class="lab">Adım 1 · İndir</p><p class="ttl">Siyah buton senin bilgisayarını tanır.</p>
+<p class="sub">Windows'ta</p><img src="img/01_indirme_windows.jpg" alt="claude.com/download sayfası, Download for Windows butonu turuncu çerçeveyle işaretli" width="1680" height="480" loading="lazy">
+<p class="sub">Mac'te</p><img src="img/02_indirme_mac.jpg" alt="Aynı sayfa Mac'te, Download for macOS butonu işaretli" width="1680" height="480" loading="lazy"></figure>
+<p>Tarayıcının adres çubuğuna <code>claude.com/download</code> yaz. Üstteki siyah butonda senin sistemin yazar: Windows'ta <b>Download for Windows</b>, Mac'te <b>Download for macOS</b>. Ona bas.</p>
+
+<h2>2. Ya da listeden seç</h2>
+<figure class="tall"><p class="lab">Adım 2 · Seçenekler</p><p class="ttl">Aynı butonlar aşağıdaki "Desktop" kartında da var.</p><img src="img/03_desktop_kart.jpg" alt="Desktop kartı: macOS Download, Windows Download ve Microsoft Store butonları işaretli" width="800" height="1080" loading="lazy"></figure>
+<p>Sayfayı biraz kaydır. macOS ve Windows için <b>Download</b> butonları var. Windows'ta istersen <b>Microsoft Store</b> butonundan da kurabilirsin.</p>
+
+<h2>3. Kur ve aç</h2>
+<figure><p class="lab">Adım 3 · Kurulum</p><p class="ttl">İnen dosyayı aç, kurulum kendi kendine biter.</p><img src="img/05_kur_ac.jpg" alt="Kur ve aç kartı: Windows'ta dosyaya çift tıkla ve Başlat menüsünden aç, Mac'te dosyayı aç ve Uygulamalar klasöründen aç" width="1048" height="712" loading="lazy"></figure>
+<ul>
+<li><b>Windows:</b> inen dosyaya çift tıkla. Bitince Claude'u <b>Başlat</b> menüsünden aç.</li>
+<li><b>Mac:</b> inen dosyayı aç, ekrandaki adımlarla kurulumu bitir. Claude'u <b>Uygulamalar</b> klasöründen aç.</li>
+</ul>
+
+<h2>4. Giriş yap</h2>
+<figure><p class="lab">Adım 4 · Hesap</p><p class="ttl">Hesabın yoksa ücretsiz aç.</p><img src="img/06_giris.jpg" alt="Giriş yap kartı: hesabınla giriş yap, hesabın yoksa ücretsiz aç, 18 yaş ve üstü şartı" width="1048" height="592" loading="lazy"></figure>
+<p>Uygulama açılınca hesabınla gir. Tarayıcıda kullandığın hesapla aynı hesap.</p>
+
+<h2 id="telefon">5. Telefona kur</h2>
+<figure><p class="lab">Adım 5 · Telefon</p><p class="ttl">Karekodu telefonunun kamerasıyla okut.</p><img src="img/04_mobil_karekod.jpg" alt="Mobile kartı: karekod turuncu çerçeveyle işaretli, altında claude.ai/mobile adresi" width="680" height="510" loading="lazy"></figure>
+<p>Aynı indirme sayfasındaki "Mobile" kartında bir karekod var. Okutunca uygulama mağazası açılır. Karekod yerine telefondan <code>claude.ai/mobile</code> adresine de girebilirsin.</p>
+
+<h2>6. İndirmeden önce yayıncıya bak</h2>
+<figure><p class="lab">Adım 6 · Güvenlik</p><p class="ttl">Yayıncı adı Anthropic olmalı.</p><img src="img/07_yayinci.jpg" alt="İndirmeden önce kartı: yayıncıya bak, Anthropic yazmalı, benzer isimlilere dikkat, aynı hesap her cihazda aynı sohbet" width="1048" height="672" loading="lazy"></figure>
+<p>App Store ya da Google Play'de benzer isimli başka uygulamalar olabilir. Aynı hesapla girersen sohbetlerin telefonda, bilgisayarda ve tarayıcıda aynı görünür.</p>
+
+<h2 id="ilk-mesaj">7. İlk mesajını yaz</h2>
+<p>Kurulum bitti. Claude'u tanımak için şunu kopyala ve gönder:</p>
+<div class="prompt" id="p1">Kendini tanıt ve bana neler yapabileceğini üç maddede anlat.</div>
+<button type="button" id="copy">Metni kopyala</button> <span id="ok" aria-live="polite" style="margin-left:8px;font-weight:600"></span>
+<p style="margin-top:16px">Sonra kendi işinden bir şey sor. Örneğin: "Müşterime gönderilecek kısa bir teşekkür maili yaz."</p>
+
+<h2 id="sorular">Sık sorulanlar</h2>
+<details><summary>Uygulama için ücretli plan gerekir mi?</summary><p>Hayır. Uygulamalar ücretsiz plan dahil bütün planlarda var. Bazı özellikler sadece ücretli planlarda açılıyor.</p></details>
+<details><summary>Cowork ve Claude Code ücretsiz mi?</summary><p>Hayır. Masaüstü uygulamasındaki Cowork ve Code bölümleri ücretli planlarda (Pro ve üstü) açılıyor. Sohbet ücretsiz planda da var.</p></details>
+<details><summary>Tarayıcıdan kullanmakla farkı ne?</summary><p>Masaüstü uygulaması her an elinin altında durur ve bilgisayarındaki dosya ve araçlara bağlanan eklentiler kurabilirsin.</p></details>
+<details><summary>Kurulumda sorun çıktı, ne yapayım?</summary><p>Resmi yardım sayfası: <a href="https://support.claude.com/en/articles/10065433-install-claude-desktop">support.claude.com, Install Claude Desktop</a>. Adres: <code>support.claude.com</code></p></details>
+
+<h2>Serinin devamı</h2>
+<p>Sıradaki videoda Claude'a Excel, Gmail ve Drive işlerini yaptırıyoruz.</p>
+<div class="icons">
+<div><img src="img/takip.png" alt="">Serinin devamı için takip et</div>
+<div><img src="img/gonder.png" alt="">İhtiyacı olan birine gönder</div>
+</div>
+
+<hr>
+<p class="note" style="margin-top:16px">Bilgiler 19 Aralık 2026'da <a href="https://claude.com/download">claude.com/download</a> ve Claude yardım sayfasından kontrol edildi. Menü adları zamanla değişebilir.</p>
+<p class="note"><a href="../gizlilik.html">Gizlilik ve ölçüm</a> · <a href="#" id="tercih">Ölçüm tercihimi değiştir</a></p>
+</main>
+<script>{const b=document.getElementById('copy'),o=document.getElementById('ok');
+b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(document.getElementById('p1').textContent);o.textContent='Kopyalandı'}catch(e){o.textContent='Metni seçip kopyalayabilirsin'}})
+document.getElementById('tercih').addEventListener('click',e=>{e.preventDefault();window.olcumTercihiSifirla&&window.olcumTercihiSifirla()})}</script>
+<script src="../assets/onay.js"></script>
+</body></html>

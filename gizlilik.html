@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gizlilik ve ölçüm</title>
+<link rel="icon" href="assets/kalp.png">
+<meta name="description" content="codebysel rehber sayfalarında hangi verinin, neden ve nasıl ölçüldüğü.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#101522);--ink:light-dark(#191c24,#eef1f8);--soft:light-dark(#555c6e,#aab2c5);--line:light-dark(#e8eaf0,#273049);--sky:#1f6ff2;--sky2:#7fbcff;--yel:#ffd25a;--or:#ea580c;--chip:light-dark(#f2f5fb,#1a2236)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Poppins,system-ui,sans-serif;overflow-x:clip}
+main{max-width:680px;margin:0 auto;padding:28px 20px 64px}
+.brand{display:inline-flex;align-items:center;gap:8px;font:700 15px 'Pixelify Sans',monospace;color:var(--soft)}
+.brand img{width:28px;height:28px;image-rendering:pixelated;border:0;margin:0;border-radius:0}
+h1{font:700 clamp(34px,8.5vw,46px)/1.08 Poppins,sans-serif;letter-spacing:-.02em;margin:14px 0 14px}
+.lead{font-size:18px;margin:0 0 6px}
+.lead b{font-weight:600}
+.by{color:var(--soft);font-size:15px;margin:10px 0 22px}
+h2{font:700 25px/1.2 Poppins,sans-serif;margin:44px 0 14px;scroll-margin-top:16px}
+h3{font-size:19px;margin:28px 0 8px}
+p{margin:0 0 14px}
+figure{margin:0 0 14px;background:linear-gradient(160deg,var(--sky),var(--sky2));border-radius:18px;padding:14px 14px 16px}
+figure .lab{color:#dbe9ff;font-size:12px;font-weight:600;margin:0 0 2px}
+figure .ttl{color:#fff;font-weight:700;font-size:17px;line-height:1.3;margin:0 0 12px}
+figure img{display:block;width:100%;height:auto;border-radius:12px;background:#fff}
+figure.tall img{max-width:420px;margin:0 auto}
+figure.duo{display:grid;gap:10px}
+figure .sub{color:#fff;font-size:13px;font-weight:600;margin:6px 0 -4px}
+ul,ol{padding-left:22px;margin:0 0 16px}li{margin:0 0 8px}li b{font-weight:600}
+.need{background:var(--chip);border-radius:16px;padding:16px 18px 6px;margin:0 0 10px}
+.prompt{border:2px dashed var(--or);border-radius:16px;padding:16px 18px;font-weight:600;font-size:18px;margin:10px 0 12px}
+button{font:600 16px Poppins,sans-serif;background:var(--or);color:#fff;border:0;border-radius:99px;padding:12px 22px;min-height:44px;cursor:pointer;box-shadow:0 4px 0 #b44108}
+button:active{transform:translateY(2px);box-shadow:0 2px 0 #b44108}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--yel);outline-offset:3px}
+a{color:light-dark(#0b57d0,#9cc3ff);font-weight:600}
+code{font-family:ui-monospace,Menlo,Consolas,monospace;background:var(--chip);padding:2px 7px;border-radius:7px;overflow-wrap:anywhere;font-size:.92em}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px;padding:0;list-style:none}
+.toc li{margin:0}.toc a{display:block;background:var(--chip);color:var(--ink);text-decoration:none;border-radius:99px;padding:8px 14px;font-size:14px}
+hr{border:0;border-top:1px solid var(--line);margin:40px 0 0}
+details{border-top:1px solid var(--line);padding:12px 0}details:last-of-type{border-bottom:1px solid var(--line)}
+summary{font-weight:600;cursor:pointer;min-height:32px}
+details p{margin:8px 0 4px}
+.icons{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0 18px}
+.icons div{background:var(--chip);border-radius:16px;padding:14px;text-align:center;font-weight:600;font-size:15px}
+.icons img{width:72px;height:72px;image-rendering:pixelated;display:block;margin:0 auto 6px}
+.note{color:var(--soft);font-size:14px}
+</style><body><main>
+<span class="brand"><img src="assets/kalp.png" alt="">codebysel · Herkes için AI</span>
+<h1>Gizlilik ve ölçüm</h1>
+<p class="lead">Bu sayfalar Instagram'daki "Herkes için AI" videolarının rehberleri. Rehberleri daha anlaşılır yapmak için, <b>sadece sen izin verirsen</b>, sayfanın nasıl okunduğunu ölçüyorum.</p>
+<h2>Ne ölçülür?</h2>
+<ul>
+<li>Sayfanın açılması, ne kadar aşağı kaydırıldığı, hangi butonlara ve bağlantılara tıklandığı.</li>
+<li>Cihaz türü, tarayıcı, ekran boyutu ve yaklaşık konum (ülke ya da şehir düzeyinde).</li>
+<li>Bu bilgilerden oluşan anonim bir oturum kaydı.</li>
+</ul>
+<h2>Ne ölçülmez?</h2>
+<ul>
+<li>Adın, e-posta adresin, telefon numaran ya da Instagram hesabın. Sayfalarda doldurulacak bir form yok.</li>
+<li>Bu sayfalar dışında gezdiğin siteler.</li>
+</ul>
+<h2>Hangi araçla?</h2>
+<p>Ölçüm aracı <a href="https://openreplay.com">OpenReplay</a>. Veriler OpenReplay'in bulut sunucularında tutulur ve yalnızca rehberleri geliştirmek için kullanılır. Kimseyle satılmaz, paylaşılmaz, reklam için kullanılmaz. Ölçüm, tarayıcında küçük bir kayıt (yerel depolama) kullanır.</p>
+<h2>İzin ve geri alma</h2>
+<p>Rehberi ilk açtığında bir bant çıkar. <b>Kabul et</b> demezsen hiçbir ölçüm başlamaz. Tarayıcında "Do Not Track" açıksa da ölçüm yapılmaz. Kararını istediğin zaman değiştirebilirsin:</p>
+<p><button type="button" id="sifirla">Ölçüm tercihimi sıfırla</button> <span id="ok" aria-live="polite" style="margin-left:8px;font-weight:600"></span></p>
+<h2>Hakların</h2>
+<p>KVKK (6698 sayılı Kanun) ve AB'de yaşıyorsan GDPR kapsamında verine erişme, düzeltilmesini ya da silinmesini isteme hakkın var. Bunun için Instagram'da codebysel hesabına mesaj atman yeterli.</p>
+<hr>
+<p class="note" style="margin-top:16px">Son güncelleme: 20 Aralık 2026 · <a href="./">Bütün rehberler</a></p>
+</main>
+<script>{document.getElementById('sifirla').addEventListener('click',()=>{try{localStorage.removeItem('cbs-olcum-onayi')}catch(e){}document.getElementById('ok').textContent='Sıfırlandı. Bir rehberi açınca tekrar sorulacak.'})}</script>
+</body></html>
