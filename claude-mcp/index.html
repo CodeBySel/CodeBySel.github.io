@@ -51,7 +51,7 @@ details p{margin:8px 0 4px}
 <span class="brand"><img src="img/kalp.png" alt="">codebysel · Herkes için AI</span>
 <h1>Claude MCP nasıl kullanılır?</h1>
 <p class="lead">Claude'a <b>Excel</b> hazırlat, <b>Drive</b> dosyanı okut, <b>Gmail</b>'den mail taslağı yazdır, <b>Chrome</b>'da sekme açtır. Örneğimiz küçük bir butiğin sahibi Deniz.</p>
-<p class="by">Herkes için AI serisi · 8. video rehberi</p>
+<p class="by">Herkes için AI serisi · video rehberi</p>
 
 <figure><p class="lab">Özet</p><p class="ttl">Claude sohbetin dışına çıkıp senin araçlarınla çalışabiliyor.</p><img src="img/00_hero.jpg" alt="Claude logosu ve altında Excel, Gmail, Drive, Chrome logoları, Bunun adı MCP yazısı" width="960" height="740"></figure>
 
@@ -70,14 +70,14 @@ details p{margin:8px 0 4px}
 <p class="note">Claude kurulu değilse önce <a href="../claude-kurulum/">Claude kurulum rehberine</a> bak.</p>
 
 <h2 id="excel">1. Tek mesajla Excel tablosu</h2>
-<figure><p class="lab">Adım 1 · Excel</p><p class="ttl">Ne istediğini yaz, dosya hazır gelsin.</p><img src="img/02_excel.jpg" alt="Sohbette istek ve altında satislar_aralik.xlsx dosya kartı: Ürün, Adet, Fiyat, Toplam sütunlu tablo, İndir ve Drive'a kaydet butonları" width="960" height="730" loading="lazy"></figure>
+<figure><p class="lab">Adım 1 · Excel</p><p class="ttl">Ne istediğini yaz, dosya hazır gelsin.</p><img src="img/02_excel.jpg" alt="Gerçek Claude sohbeti: Ürün, Adet, Fiyat, Toplam sütunlu tablo, genel toplam 31.140 TL ve altında Aralik 2026 Satislar XLSX dosya kartı işaretli" width="960" height="600" loading="lazy"></figure>
 <p>Claude'a şunu yaz:</p>
 <div class="prompt" id="p1">Bu ayki satışlarımla ürün, adet, fiyat ve toplam sütunlu bir Excel tablosu hazırla.</div>
 <button type="button" data-copy="p1">Metni kopyala</button> <span class="ok" aria-live="polite"></span>
 <p style="margin-top:14px">Satışlarını mesaja yapıştırabilir ya da dosya olarak ekleyebilirsin. Hazır gelen dosyayı <b>indir</b> ya da Drive bağlıysa <b>Drive'a kaydet</b>. Dosya üretme özelliği kapalıysa: <b>Ayarlar › Capabilities</b> (Yetenekler) bölümünden aç.</p>
 
 <h2 id="drive">2. Drive dosyanı okut</h2>
-<figure><p class="lab">Adım 2 · Drive</p><p class="ttl">Mesaj kutusundaki artıya bas, "Add from Google Drive" de.</p><img src="img/03_drive.jpg" alt="Mesaj kutusunun artı menüsü açık, Add from Google Drive satırı turuncu çerçeveyle işaretli" width="960" height="730" loading="lazy"></figure>
+<figure><p class="lab">Adım 2 · Drive</p><p class="ttl">Mesaj kutusundaki artıya bas, "Add from Google Drive" de.</p><img src="img/03_drive.jpg" alt="Gerçek Claude ekranı: mesaj kutusunun artı menüsü açık, Add from Google Drive ve Connect satırı turuncu çerçeveyle işaretli" width="960" height="524" loading="lazy"></figure>
 <ol>
 <li>Mesaj kutusunun solundaki <b>+</b> butonuna bas.</li>
 <li><b>Add from Google Drive</b> seç. İlk seferde Google hesabınla izin vermen istenir.</li>
@@ -93,10 +93,11 @@ details p{margin:8px 0 4px}
 <li>Listeden <b>Gmail</b>'i bul, <b>Bağlan</b> (Connect) de.</li>
 <li>Açılan Google ekranında hesabını seç ve izin ver.</li>
 </ol>
+<figure><p class="lab">Adım 3 · Kontrol</p><p class="ttl">Bağlandıysa artı › Plugins › Connectors altında Gmail açık görünür.</p><img src="img/04b_baglayici.jpg" alt="Gerçek Claude ekranı: artı menüsünde Plugins, Connectors alt menüsü açık, Gmail anahtarı açık ve işaretli" width="960" height="524" loading="lazy"></figure>
 <p class="note">Aynı şeyi tarayıcıdan da yapabilirsin: <code>claude.com/connectors</code> sayfasında Gmail'i aç, <b>Add to Claude</b> butonuna bas. Görüntü bu sayfadan, 20 Aralık 2026'da alındı.</p>
 
 <h2>4. Mail taslağı yazdır</h2>
-<figure><p class="lab">Adım 4 · Mail</p><p class="ttl">Claude önce taslağı gösterir. Sen onay vermeden mail gitmez.</p><img src="img/05_mail.jpg" alt="Sohbette mail isteği, altında Gmail taslak kartı: Kime Tedarikçi, Konu Sipariş onayı; altta Sen onay vermeden gitmez yazısı" width="960" height="730" loading="lazy"></figure>
+<figure><p class="lab">Adım 4 · Mail</p><p class="ttl">Claude önce taslağı gösterir. Sen onay vermeden mail gitmez.</p><img src="img/05_mail.jpg" alt="Gerçek Claude cevabı: Taslak Gmail'de hazır, gönderilmedi. Kime tedarikci@ornek.com, Konu Sipariş onayı, altında Taslağı Gmail'de aç bağlantısı" width="960" height="433" loading="lazy"></figure>
 <div class="prompt" id="p3">Tedarikçime siparişi onaylayan kısa bir mail hazırla.</div>
 <button type="button" data-copy="p3">Metni kopyala</button> <span class="ok" aria-live="polite"></span>
 <p style="margin-top:14px">Claude gelen kutunda arayabilir, uzun yazışmaları özetleyebilir ve taslak yazabilir. Gönderme, yanıtlama ve iletme her seferinde senin onayını ister.</p>
@@ -111,7 +112,8 @@ details p{margin:8px 0 4px}
 </ol>
 
 <h2>6. Tarayıcıda iş yaptır</h2>
-<figure><p class="lab">Adım 6 · Yan panel</p><p class="ttl">Claude sekme açar, tıklar, form doldurur.</p><img src="img/07_yan_panel.jpg" alt="Solda kargo takip sayfası, sağda Claude yan paneli. Claude üç sipariş kodunu forma yazmış, durumları Yolda" width="960" height="570" loading="lazy"></figure>
+<figure><p class="lab">Adım 6 · Yan panel</p><p class="ttl">Claude sekme açar, tıklar, form doldurur.</p><img src="img/07_yan_panel.jpg" alt="Claude in Chrome tanıtım videosundan kare: solda bir web sayfası, sağda Chrome'un yan panelinde Claude bir görev üzerinde çalışıyor" width="960" height="536" loading="lazy"></figure>
+<p class="note">Bu görüntü claude.com/chrome sayfasındaki resmi tanıtım videosundan. Diğer ekranlar gerçek bir Claude hesabından, 25 Aralık 2026'da alındı.</p>
 <div class="prompt" id="p4">Kargo sitesinde bu üç siparişin durumuna bak, tabloya yaz.</div>
 <button type="button" data-copy="p4">Metni kopyala</button> <span class="ok" aria-live="polite"></span>
 <figure style="margin-top:18px"><p class="lab">Bilmen gerekenler</p><p class="ttl">Ödeme ya da şifre gereken sayfalarda kontrolü sen al.</p><img src="img/08_dikkat.jpg" alt="Kart: ücretli planlarda var, ödeme ve şifre kontrolü sende, sadece Chrome, mobil yok" width="960" height="560" loading="lazy"></figure>
