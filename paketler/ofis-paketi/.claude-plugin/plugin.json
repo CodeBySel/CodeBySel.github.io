@@ -1,0 +1,16 @@
+{
+  "name": "ofis-paketi",
+  "displayName": "Ofis Paketi",
+  "version": "1.0.0",
+  "description": "Ofis çalışanları için: toplantı notu, mail, tablo raporu ve sunum.",
+  "author": {
+    "name": "codebysel",
+    "url": "https://codebysel.github.io"
+  },
+  "homepage": "https://codebysel.github.io/baslangic-paketi/",
+  "license": "MIT",
+  "keywords": [
+    "turkce",
+    "baslangic"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "ogretmen-paketi",
+  "displayName": "Öğretmen Paketi",
+  "version": "1.0.0",
+  "description": "Öğretmenler için: ders planı, sınav, seviyeye uyarlama ve veli mesajı.",
+  "author": {
+    "name": "codebysel",
+    "url": "https://codebysel.github.io"
+  },
+  "homepage": "https://codebysel.github.io/baslangic-paketi/",
+  "license": "MIT",
+  "keywords": [
+    "turkce",
+    "baslangic"
+  ]
+}
