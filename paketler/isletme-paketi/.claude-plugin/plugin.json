@@ -1,0 +1,16 @@
+{
+  "name": "isletme-paketi",
+  "displayName": "İşletme Paketi",
+  "version": "1.0.0",
+  "description": "Esnaf ve küçük işletme için: teklif, müşteri yanıtı, gelir gider ve iş ilanı.",
+  "author": {
+    "name": "codebysel",
+    "url": "https://codebysel.github.io"
+  },
+  "homepage": "https://codebysel.github.io/baslangic-paketi/",
+  "license": "MIT",
+  "keywords": [
+    "turkce",
+    "baslangic"
+  ]
+}

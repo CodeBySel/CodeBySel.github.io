@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ücretsiz Claude skill başlangıç paketi (Türkçe)</title>
+<link rel="icon" href="../assets/kalp.png">
+<meta name="description" content="Ofis, öğretmen, işletme, reklam ve video için ücretsiz, Türkçe Claude skill paketleri. Adresi kopyala, Claude'a yapıştır, işine uyan paketi kur.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#101522);--ink:light-dark(#191c24,#eef1f8);--soft:light-dark(#555c6e,#aab2c5);--line:light-dark(#e8eaf0,#273049);--sky:#1f6ff2;--sky2:#7fbcff;--yel:#ffd25a;--or:#ea580c;--chip:light-dark(#f2f5fb,#1a2236)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Poppins,system-ui,sans-serif;overflow-x:clip}
+main{max-width:680px;margin:0 auto;padding:28px 20px 64px}
+.brand{display:inline-flex;align-items:center;gap:8px;font:700 15px 'Pixelify Sans',monospace;color:var(--soft)}
+.brand img{width:28px;height:28px;image-rendering:pixelated;border:0;margin:0;border-radius:0}
+h1{font:700 clamp(34px,8.5vw,46px)/1.08 Poppins,sans-serif;letter-spacing:-.02em;margin:14px 0 14px}
+.lead{font-size:18px;margin:0 0 6px}
+.lead b{font-weight:600}
+.by{color:var(--soft);font-size:15px;margin:10px 0 22px}
+h2{font:700 25px/1.2 Poppins,sans-serif;margin:44px 0 14px;scroll-margin-top:16px}
+h3{font-size:19px;margin:28px 0 8px}
+p{margin:0 0 14px}
+figure{margin:0 0 14px;background:linear-gradient(160deg,var(--sky),var(--sky2));border-radius:18px;padding:14px 14px 16px}
+figure .lab{color:#dbe9ff;font-size:12px;font-weight:600;margin:0 0 2px}
+figure .ttl{color:#fff;font-weight:700;font-size:17px;line-height:1.3;margin:0 0 12px}
+figure img{display:block;width:100%;height:auto;border-radius:12px;background:#fff}
+figure.tall img{max-width:420px;margin:0 auto}
+figure.duo{display:grid;gap:10px}
+figure .sub{color:#fff;font-size:13px;font-weight:600;margin:6px 0 -4px}
+ul,ol{padding-left:22px;margin:0 0 16px}li{margin:0 0 8px}li b{font-weight:600}
+.need{background:var(--chip);border-radius:16px;padding:16px 18px 6px;margin:0 0 10px}
+.prompt{border:2px dashed var(--or);border-radius:16px;padding:16px 18px;font-weight:600;font-size:18px;margin:10px 0 12px}
+button{font:600 16px Poppins,sans-serif;background:var(--or);color:#fff;border:0;border-radius:99px;padding:12px 22px;min-height:44px;cursor:pointer;box-shadow:0 4px 0 #b44108}
+button:active{transform:translateY(2px);box-shadow:0 2px 0 #b44108}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--yel);outline-offset:3px}
+a{color:light-dark(#0b57d0,#9cc3ff);font-weight:600}
+code{font-family:ui-monospace,Menlo,Consolas,monospace;background:var(--chip);padding:2px 7px;border-radius:7px;overflow-wrap:anywhere;font-size:.92em}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px;padding:0;list-style:none}
+.toc li{margin:0}.toc a{display:block;background:var(--chip);color:var(--ink);text-decoration:none;border-radius:99px;padding:8px 14px;font-size:14px}
+hr{border:0;border-top:1px solid var(--line);margin:40px 0 0}
+details{border-top:1px solid var(--line);padding:12px 0}details:last-of-type{border-bottom:1px solid var(--line)}
+summary{font-weight:600;cursor:pointer;min-height:32px}
+details p{margin:8px 0 4px}
+.icons{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0 18px}
+.icons div{background:var(--chip);border-radius:16px;padding:14px;text-align:center;font-weight:600;font-size:15px}
+.icons img{width:72px;height:72px;image-rendering:pixelated;display:block;margin:0 auto 6px}
+.note{color:var(--soft);font-size:14px}
+.ok{margin-left:8px;font-weight:600}
+
+.addr{font:600 clamp(15px,4.4vw,20px) ui-monospace,Menlo,Consolas,monospace;overflow-wrap:anywhere}
+.pk{border:1px solid var(--line);border-radius:18px;padding:18px 18px 8px;margin:0 0 16px;scroll-margin-top:16px}
+.pk h3{margin:0 0 6px;font-size:21px}.pk .k{font-weight:600;margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0 0 14px}
+.chips li{margin:0;background:var(--chip);border-radius:99px;padding:6px 13px;font-size:14px;font-weight:500}
+.prompt.sm{font-size:16px;padding:12px 14px}
+.ui{background:#fff;color:#191c24;border-radius:12px;padding:14px;font-size:15px;line-height:1.4}
+.ui .row{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 12px;border-radius:10px}
+.ui .row+.row{margin-top:4px}
+.ui .on{outline:3px solid #ea580c;font-weight:600;background:#fff6ef}
+.ui .in{border:1px solid #c9cfdd;border-radius:10px;padding:11px 12px;font:600 14px ui-monospace,Menlo,Consolas,monospace;overflow-wrap:anywhere}
+.ui .btn{background:#191c24;color:#fff;border-radius:9px;padding:6px 14px;font-weight:600;font-size:14px;flex:none}
+.ui small{display:block;color:#555c6e;font-weight:400}
+</style></head><body><main>
+<span class="brand"><img src="img/kalp.png" alt="">codebysel · Herkes için AI</span>
+<h1>Ücretsiz skill başlangıç paketi</h1>
+<p class="lead">Skill aramakla uğraşma. Beş meslek için <b>20 Türkçe skill</b> hazırladım. Adresi kopyala, Claude'a yapıştır, <b>işine uyan paketi</b> kur.</p>
+<p class="by">Herkes için AI serisi · 10. video rehberi</p>
+
+<div class="prompt addr" id="adres">CodeBySel/CodeBySel.github.io</div>
+<button type="button" data-copy="adres">Adresi kopyala</button> <span class="ok" aria-live="polite"></span>
+
+<ul class="toc" style="margin-top:22px"><li><a href="#kur">Kurulum</a></li><li><a href="#ofis-paketi">Ofis</a></li><li><a href="#ogretmen-paketi">Öğretmen</a></li><li><a href="#isletme-paketi">İşletme</a></li><li><a href="#reklam-paketi">Reklam ve pazarlama</a></li><li><a href="#video-paketi">Video</a></li><li><a href="#sorular">Sorular</a></li></ul>
+
+<h2>Neler lazım?</h2>
+<div class="need"><ul>
+<li><b>Claude hesabı.</b> Ücretsiz plan yeterli. Kurulu değilse önce <a href="../claude-kurulum/">Claude kurulum rehberine</a> bak.</li>
+<li><b>Bilgisayar.</b> Kurulumu claude.ai sitesinden ya da masaüstü uygulamasından yap.</li>
+<li><b>Dosya oluşturma açık olsun:</b> Ayarlar › Capabilities. Skill'ler bununla çalışıyor.</li>
+</ul></div>
+
+<h2 id="kur">Kurulum: 3 adım</h2>
+<figure><p class="lab">Adım 1 · Plugins</p><p class="ttl">Sol menüden Plugins sayfasını aç, Add › Add marketplace de.</p><div class="ui"><div class="row"><span>Plugins</span><span class="btn">Add</span></div><div class="row"><span>Upload plugin</span></div><div class="row on"><span>Add marketplace</span></div></div></figure>
+<p>Sol menüde <b>Plugins</b> görünmüyorsa <b>Customize</b> menüsüne gir, <b>Plugins</b> sekmesi orada.</p>
+<figure><p class="lab">Adım 2 · Yapıştır</p><p class="ttl">Add from a repository seç, adresi yapıştır.</p><div class="ui"><div class="row on"><span>Add from a repository</span></div><div class="in" style="margin-top:12px">CodeBySel/CodeBySel.github.io</div></div></figure>
+<figure><p class="lab">Adım 3 · Seç</p><p class="ttl">Listeden sadece kendi işine uyan paketi ekle.</p><div class="ui"><div class="row on"><span>Öğretmen Paketi<small>Ders planı, sınav, veli mesajı</small></span><span class="btn">Add</span></div><div class="row"><span>Ofis Paketi</span></div><div class="row"><span>İşletme Paketi</span></div><div class="row"><span>Reklam ve Pazarlama Paketi</span></div><div class="row"><span>Video Paketi</span></div></div></figure>
+<p>Bitti. Yeni bir sohbet aç ve işini normal cümleyle yaz. Claude doğru skill'i kendisi seçer. Seçmezse adıyla iste: "ders planı skill'ini kullan".</p>
+<p class="note">Bu çizimler temsilidir. Buton adları Claude'un resmi yardım sayfasından alındı.</p>
+
+<figure><p class="lab">Önemli</p><p class="ttl">İhtiyacın yoksa kurma. Kurulu her skill, sen kullanmasan da token harcar.</p><div class="ui"><div class="row"><span>1 paket (4 skill)</span><b>yaklaşık 400 token</b></div><div class="row"><span>5 paketin hepsi (20 skill)</span><b>yaklaşık 2.000 token</b></div></div></figure>
+<p>Bu, Claude'un skill adlarını ve açıklamalarını okuması için her sohbette harcanan miktar. Öğretmensen sana Öğretmen Paketi yeter.</p>
+
+<h2>Paketlerin içinde ne var?</h2>
+<section class="pk" id="ofis-paketi"><h3>Ofis Paketi</h3><p>Dağınık toplantı notunu tutanağa çevirir, mail yazar, Excel’den rapor, nottan sunum çıkarır.</p><ul class="chips"><li>Toplantı notu</li><li>İş maili</li><li>Tablo raporu</li><li>Sunum hazırla</li></ul>
+<p class="k">Kurduktan sonra bunu dene:</p><div class="prompt sm" id="d0">Şu toplantı notunu tutanağa çevir, kim ne yapacak tablo yap: </div>
+<button type="button" data-copy="d0">Örneği kopyala</button> <span class="ok" aria-live="polite"></span>
+<p class="note" style="margin-top:12px">Yanına yakışan bağlayıcılar: Gmail, Google Takvim, Google Drive. Zorunlu değil.</p></section>
+<section class="pk" id="ogretmen-paketi"><h3>Öğretmen Paketi</h3><p>Ders planı, sınav ve cevap anahtarı, seviyeye göre metin, veli mesajı hazırlar.</p><ul class="chips"><li>Ders planı</li><li>Sınav hazırla</li><li>Seviyeye uyarla</li><li>Veli mesajı</li></ul>
+<p class="k">Kurduktan sonra bunu dene:</p><div class="prompt sm" id="d1">7. sınıf fen, kuvvet ve hareket konusundan 5 soruluk kısa bir sınav ve cevap anahtarı hazırla.</div>
+<button type="button" data-copy="d1">Örneği kopyala</button> <span class="ok" aria-live="polite"></span>
+<p class="note" style="margin-top:12px">Yanına yakışan bağlayıcılar: Google Drive. Zorunlu değil.</p></section>
+<section class="pk" id="isletme-paketi"><h3>İşletme Paketi</h3><p>Teklif, müşteri yanıtı, gelir gider tablosu ve iş ilanı hazırlar.</p><ul class="chips"><li>Teklif hazırla</li><li>Müşteri yanıtı</li><li>Gelir gider</li><li>İş ilanı</li></ul>
+<p class="k">Kurduktan sonra bunu dene:</p><div class="prompt sm" id="d2">Müşterim Google’a şunu yazdı, benim adıma cevap hazırla: </div>
+<button type="button" data-copy="d2">Örneği kopyala</button> <span class="ok" aria-live="polite"></span>
+<p class="note" style="margin-top:12px">Yanına yakışan bağlayıcılar: Gmail, Google Drive. Zorunlu değil.</p></section>
+<section class="pk" id="reklam-paketi"><h3>Reklam ve Pazarlama Paketi</h3><p>Marka dilini çıkarır, reklam metni, içerik takvimi ve kampanya planı yazar.</p><ul class="chips"><li>Marka sesi</li><li>Reklam metni</li><li>İçerik takvimi</li><li>Kampanya planı</li></ul>
+<p class="k">Kurduktan sonra bunu dene:</p><div class="prompt sm" id="d3">Butik kahve dükkanım var, haftada 3 paylaşım yapabilirim. Instagram için bir haftalık plan yap.</div>
+<button type="button" data-copy="d3">Örneği kopyala</button> <span class="ok" aria-live="polite"></span>
+<p class="note" style="margin-top:12px">Yanına yakışan bağlayıcılar: Canva, Gmail. Zorunlu değil.</p></section>
+<section class="pk" id="video-paketi"><h3>Video Paketi</h3><p>Reels senaryosu, kurgu planı, düzgün altyazı ve açıklama hazırlar.</p><ul class="chips"><li>Reels senaryosu</li><li>Kurgu planı</li><li>Altyazı düzelt</li><li>Video açıklaması</li></ul>
+<p class="k">Kurduktan sonra bunu dene:</p><div class="prompt sm" id="d4">Evde ekmek yapımı hakkında 30 saniyelik reels metni yaz.</div>
+<button type="button" data-copy="d4">Örneği kopyala</button> <span class="ok" aria-live="polite"></span>
+<p class="note" style="margin-top:12px">Yanına yakışan bağlayıcılar: Canva, ElevenLabs. Zorunlu değil.</p></section>
+
+<h2>Daha fazlasını istersen</h2>
+<p>Bunlar benim yazdığım skill'ler değil, benim Claude hesabımda da kurulu olan hazır eklentiler. Plugins sayfasındaki <b>Discover</b> bölümünde adını arat. İçleri İngilizce, ama Claude'a Türkçe yazabilirsin. Yine aynı kural: lazımsa kur.</p>
+<ul>
+<li><b>Small Business</b> (Anthropic): küçük işletme için fatura takibi, teklif, işe alım. 44 skill var, token payı da ona göre büyük.</li>
+<li><b>Marketing</b> (Anthropic): kampanya, SEO ve performans raporu.</li>
+<li><b>Design</b> (Anthropic): tasarım yorumu ve arayüz metni.</li>
+<li><b>Remotion</b>: kodla video hazırlamak isteyenler için.</li>
+</ul>
+<p>PowerPoint, Word, Excel ve PDF skill'leri ise Claude'da hazır geliyor, onları kurmana gerek yok. Gmail ve Drive bağlamak için <a href="../claude-mcp/">MCP rehberine</a> bak.</p>
+
+<h2 id="sorular">Sık sorulanlar</h2>
+<details><summary>Gerçekten ücretsiz mi?</summary><p>Evet. Paketler açık kaynak, MIT lisanslı. İstediğin gibi kullan, değiştir, paylaş. Claude'un kendi kullanım limiti yine geçerli.</p></details>
+<details><summary>Güvenli mi?</summary><p>İçlerinde sadece yazılı talimat var. Program, script ya da dışarı veri gönderen bir komut yok. Kurmadan önce hepsini <a href="https://github.com/CodeBySel/CodeBySel.github.io/tree/main/paketler">GitHub'da okuyabilirsin</a>.</p></details>
+<details><summary>Paketi nasıl kaldırırım?</summary><p>Plugins sayfasında paketi bul ve kaldır ya da kapat. Kapattığın paket token harcamaz.</p></details>
+<details><summary>Telefondan kurabilir miyim?</summary><p>Resmi sayfa kurulumu web ve masaüstü için anlatıyor. O yüzden bilgisayardan kur.</p></details>
+<details><summary>Claude Code kullanıyorum, komutu ne?</summary><p>Önce <code>/plugin marketplace add CodeBySel/CodeBySel.github.io</code>, sonra örneğin <code>/plugin install ofis-paketi@codebysel</code>.</p></details>
+<details><summary>Sonuçlara güvenebilir miyim?</summary><p>Skill işi düzene sokar, ama Claude yanılabilir. Rakamları, tarihleri ve sınav sorularını kullanmadan önce kontrol et.</p></details>
+
+<h2>Serinin devamı</h2>
+<p>Hangi mesleğe paket yapayım? Videonun altına yaz.</p>
+<div class="icons">
+<div><img src="img/takip.png" alt="">Serinin devamı için takip et</div>
+<div><img src="img/gonder.png" alt="">İhtiyacı olan birine gönder</div>
+</div>
+
+<hr>
+<p class="note" style="margin-top:16px">Bilgiler 27 Aralık 2026'da Claude yardım sayfasından kontrol edildi (<a href="https://support.claude.com/en/articles/13837440-use-plugins-in-claude">Use plugins in Claude</a>). Token sayıları Claude Code'un kendi tahminidir. Menü adları zamanla değişebilir.</p>
+<p class="note"><a href="../gizlilik.html">Gizlilik ve ölçüm</a> · <a href="#" id="tercih">Ölçüm tercihimi değiştir</a></p>
+</main>
+<script>{document.querySelectorAll('button[data-copy]').forEach(b=>{const o=b.nextElementSibling;
+b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(document.getElementById(b.dataset.copy).textContent);o.textContent='Kopyalandı'}catch(e){o.textContent='Metni seçip kopyalayabilirsin'}})});
+document.getElementById('tercih').addEventListener('click',e=>{e.preventDefault();window.olcumTercihiSifirla&&window.olcumTercihiSifirla()})}</script>
+<script src="../assets/onay.js"></script>
+</body></html>

@@ -1,0 +1,16 @@
+{
+  "name": "video-paketi",
+  "displayName": "Video Paketi",
+  "version": "1.0.0",
+  "description": "Video çeken ve kurgulayanlar için: Reels senaryosu, kurgu planı, altyazı ve açıklama.",
+  "author": {
+    "name": "codebysel",
+    "url": "https://codebysel.github.io"
+  },
+  "homepage": "https://codebysel.github.io/baslangic-paketi/",
+  "license": "MIT",
+  "keywords": [
+    "turkce",
+    "baslangic"
+  ]
+}

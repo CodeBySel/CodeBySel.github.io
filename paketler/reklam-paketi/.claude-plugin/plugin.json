@@ -1,0 +1,16 @@
+{
+  "name": "reklam-paketi",
+  "displayName": "Reklam ve Pazarlama Paketi",
+  "version": "1.0.0",
+  "description": "Reklamcı ve pazarlamacılar için: marka sesi, reklam metni, içerik takvimi ve kampanya planı.",
+  "author": {
+    "name": "codebysel",
+    "url": "https://codebysel.github.io"
+  },
+  "homepage": "https://codebysel.github.io/baslangic-paketi/",
+  "license": "MIT",
+  "keywords": [
+    "turkce",
+    "baslangic"
+  ]
+}

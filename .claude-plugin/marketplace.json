@@ -1,0 +1,45 @@
+{
+  "name": "codebysel",
+  "description": "codebysel ücretsiz Türkçe skill başlangıç paketleri. Sadece işine uyanı kur.",
+  "owner": {
+    "name": "codebysel",
+    "url": "https://codebysel.github.io"
+  },
+  "plugins": [
+    {
+      "name": "ofis-paketi",
+      "displayName": "Ofis Paketi",
+      "source": "./paketler/ofis-paketi",
+      "description": "Ofis çalışanları için: toplantı notu, mail, tablo raporu ve sunum.",
+      "category": "productivity"
+    },
+    {
+      "name": "ogretmen-paketi",
+      "displayName": "Öğretmen Paketi",
+      "source": "./paketler/ogretmen-paketi",
+      "description": "Öğretmenler için: ders planı, sınav, seviyeye uyarlama ve veli mesajı.",
+      "category": "productivity"
+    },
+    {
+      "name": "isletme-paketi",
+      "displayName": "İşletme Paketi",
+      "source": "./paketler/isletme-paketi",
+      "description": "Esnaf ve küçük işletme için: teklif, müşteri yanıtı, gelir gider ve iş ilanı.",
+      "category": "productivity"
+    },
+    {
+      "name": "reklam-paketi",
+      "displayName": "Reklam ve Pazarlama Paketi",
+      "source": "./paketler/reklam-paketi",
+      "description": "Reklamcı ve pazarlamacılar için: marka sesi, reklam metni, içerik takvimi ve kampanya planı.",
+      "category": "productivity"
+    },
+    {
+      "name": "video-paketi",
+      "displayName": "Video Paketi",
+      "source": "./paketler/video-paketi",
+      "description": "Video çeken ve kurgulayanlar için: Reels senaryosu, kurgu planı, altyazı ve açıklama.",
+      "category": "productivity"
+    }
+  ]
+}
