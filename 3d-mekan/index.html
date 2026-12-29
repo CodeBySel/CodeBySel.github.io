@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Telefonla tara, 3D olarak sitene koy</title>
+<link rel="icon" href="../assets/kalp.png">
+<meta name="description" content="3D Model Anything ile bir odayı iPhone'la tara, yapay zekâya 3D kurdur, web sayfası olarak paylaş. Adım adım Türkçe rehber.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#101522);--ink:light-dark(#191c24,#eef1f8);--soft:light-dark(#555c6e,#aab2c5);--line:light-dark(#e8eaf0,#273049);--sky:#1f6ff2;--sky2:#7fbcff;--yel:#ffd25a;--or:#ea580c;--chip:light-dark(#f2f5fb,#1a2236)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Poppins,system-ui,sans-serif;overflow-x:clip}
+main{max-width:680px;margin:0 auto;padding:28px 20px 64px}
+.brand{display:inline-flex;align-items:center;gap:8px;font:700 15px 'Pixelify Sans',monospace;color:var(--soft)}
+.brand img{width:28px;height:28px;image-rendering:pixelated;border:0;margin:0;border-radius:0}
+h1{font:700 clamp(34px,8.5vw,46px)/1.08 Poppins,sans-serif;letter-spacing:-.02em;margin:14px 0 14px}
+.lead{font-size:18px;margin:0 0 6px}
+.lead b{font-weight:600}
+.by{color:var(--soft);font-size:15px;margin:10px 0 22px}
+h2{font:700 25px/1.2 Poppins,sans-serif;margin:44px 0 14px;scroll-margin-top:16px}
+h3{font-size:19px;margin:28px 0 8px}
+p{margin:0 0 14px}
+figure{margin:0 0 14px;background:linear-gradient(160deg,var(--sky),var(--sky2));border-radius:18px;padding:14px 14px 16px}
+figure .lab{color:#dbe9ff;font-size:12px;font-weight:600;margin:0 0 2px}
+figure .ttl{color:#fff;font-weight:700;font-size:17px;line-height:1.3;margin:0 0 12px}
+figure img{display:block;width:100%;height:auto;border-radius:12px;background:#fff}
+figure.tall img{max-width:420px;margin:0 auto}
+figure.duo{display:grid;gap:10px}
+figure .sub{color:#fff;font-size:13px;font-weight:600;margin:6px 0 -4px}
+ul,ol{padding-left:22px;margin:0 0 16px}li{margin:0 0 8px}li b{font-weight:600}
+.need{background:var(--chip);border-radius:16px;padding:16px 18px 6px;margin:0 0 10px}
+.prompt{border:2px dashed var(--or);border-radius:16px;padding:16px 18px;font-weight:600;font-size:18px;margin:10px 0 12px}
+button{font:600 16px Poppins,sans-serif;background:var(--or);color:#fff;border:0;border-radius:99px;padding:12px 22px;min-height:44px;cursor:pointer;box-shadow:0 4px 0 #b44108}
+button:active{transform:translateY(2px);box-shadow:0 2px 0 #b44108}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--yel);outline-offset:3px}
+a{color:light-dark(#0b57d0,#9cc3ff);font-weight:600}
+code{font-family:ui-monospace,Menlo,Consolas,monospace;background:var(--chip);padding:2px 7px;border-radius:7px;overflow-wrap:anywhere;font-size:.92em}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px;padding:0;list-style:none}
+.toc li{margin:0}.toc a{display:block;background:var(--chip);color:var(--ink);text-decoration:none;border-radius:99px;padding:8px 14px;font-size:14px}
+hr{border:0;border-top:1px solid var(--line);margin:40px 0 0}
+details{border-top:1px solid var(--line);padding:12px 0}details:last-of-type{border-bottom:1px solid var(--line)}
+summary{font-weight:600;cursor:pointer;min-height:32px}
+details p{margin:8px 0 4px}
+.icons{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0 18px}
+.icons div{background:var(--chip);border-radius:16px;padding:14px;text-align:center;font-weight:600;font-size:15px}
+.icons img{width:72px;height:72px;image-rendering:pixelated;display:block;margin:0 auto 6px}
+.note{color:var(--soft);font-size:14px}
+.ok{margin-left:8px;font-weight:600}
+
+.addr{font:600 clamp(15px,4.4vw,20px) ui-monospace,Menlo,Consolas,monospace;overflow-wrap:anywhere}
+.pk{border:1px solid var(--line);border-radius:18px;padding:18px 18px 8px;margin:0 0 16px;scroll-margin-top:16px}
+.pk h3{margin:0 0 6px;font-size:21px}.pk .k{font-weight:600;margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0 0 14px}
+.chips li{margin:0;background:var(--chip);border-radius:99px;padding:6px 13px;font-size:14px;font-weight:500}
+.prompt.sm{font-size:16px;padding:12px 14px}
+.ui{background:#fff;color:#191c24;border-radius:12px;padding:14px;font-size:15px;line-height:1.4}
+.ui .row{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 12px;border-radius:10px}
+.ui .row+.row{margin-top:4px}
+.ui .on{outline:3px solid #ea580c;font-weight:600;background:#fff6ef}
+.ui .in{border:1px solid #c9cfdd;border-radius:10px;padding:11px 12px;font:600 14px ui-monospace,Menlo,Consolas,monospace;overflow-wrap:anywhere}
+.ui .btn{background:#191c24;color:#fff;border-radius:9px;padding:6px 14px;font-weight:600;font-size:14px;flex:none}
+.ui small{display:block;color:#555c6e;font-weight:400}
+</style></head><body><main>
+<span class="brand"><img src="img/kalp.png" alt="">codebysel · Herkes için AI</span>
+<h1>Telefonla tara, 3D içinde gez</h1>
+<p class="lead">Bir odayı telefonunla tarıyorsun, yapay zekâ onu <b>içinde gezilebilen bir web sayfasına</b> çeviriyor. Kod yazmıyorsun, ne istediğini söylüyorsun.</p>
+<p class="by">Ara video rehberi · Aracın adı: 3D Model Anything</p>
+<ul class="toc"><li><a href="#gez">Önce gez</a></li><li><a href="#lazim">Neler lazım</a></li><li><a href="#tara">Tara</a></li><li><a href="#kur">3D kurdur</a></li><li><a href="#duzelt">Düzelttir</a></li><li><a href="#paylas">Paylaş</a></li><li><a href="#sorular">Sorular</a></li></ul>
+
+<h2 id="gez">Önce örneği gez</h2>
+<p>Hiçbir şey kurmadan sonucun nasıl göründüğüne bak. Bu, aracı yapan Wes Bos'un kendi ofisi. Bilgisayardan açarsan içinde yürüyebilirsin.</p>
+<figure><p class="lab">Örnek</p><p class="ttl">Dollhouse: odayı döndür</p><img src="img/ofis.jpg" alt="3D ofisin dışarıdan, döndürülebilen görünümü" loading="lazy"></figure>
+<p><a href="https://wesbos.github.io/3d-model-anything/">3D ofisi aç</a></p>
+<ul><li><b>Dollhouse:</b> parmağınla ya da fareyle döndür.</li><li><b>Walk around:</b> W, A, S, D tuşlarıyla içinde yürü.</li><li><b>Top:</b> üstten bak.</li><li><b>Layout:</b> ölçülü planı gör.</li></ul>
+<figure><p class="lab">Örnek</p><p class="ttl">Walk around: içinde yürü</p><img src="img/yuru.jpg" alt="3D ofisin içinden görünüm" loading="lazy"></figure>
+
+<h2 id="lazim">Neler lazım?</h2>
+<div class="need"><ul>
+<li><b>iPhone Pro ya da iPad Pro.</b> LiDAR sensörü olan bir model ve iOS 17 ya da üstü.</li>
+<li><b>Ücretsiz uygulama:</b> <a href="https://apps.apple.com/app/3d-model-anything/id6825843398">App Store'da 3D Model Anything</a>.</li>
+<li><b>Bir bilgisayar</b> ve dosyalarında çalışabilen bir yapay zekâ aracı. Örneğin Claude Code ya da Codex. Bunların kendi üyelik ve kullanım limiti var.</li>
+</ul></div>
+
+<h2 id="tara">1. Odayı tara</h2>
+<figure class="tall"><p class="lab">Adım 1 · Telefon</p><p class="ttl">Taradığın oda böyle görünür</p><img src="img/uygulama.jpg" alt="Uygulamada taranmış bir oda ve Share room düğmesi" loading="lazy"></figure>
+<ol><li>Uygulamada <b>Scan a room</b>'a bas, odaya bir ad ver.</li><li><b>Scan</b> de ve odanın içinde yavaşça dolaş. Kırmızı yerler fotoğraf istiyor, yeşil yerler tamam.</li><li><b>Finish room</b> ile bitir.</li></ol>
+<p>İlk denemede tek ve küçük bir oda seç.</p>
+
+<h2>2. Bilgisayara gönder</h2>
+<p>Odayı aç, <b>Share room</b>'a bas. Sana bir .zip dosyası verir. Mac'e AirDrop ile, başka bilgisayara kullandığın bulut klasörüyle gönder. Sonra zip'i aç.</p>
+
+<h2 id="kur">3. Yapay zekâya kurdur</h2>
+<p>Yapay zekâ aracını bilgisayarında boş bir klasörde aç. Zip'ten çıkan oda klasörünü de oraya koy. Sonra bunu yapıştır:</p>
+<div class="prompt sm" id="p1">https://github.com/wesbos/3d-model-anything projesini bu klasöre indir ve çalışması için gerekenleri kur. Ben yazılımcı değilim, her adımı sade Türkçe anlat. Sonra scan-to-threejs skill’ini kullanarak bu klasördeki oda taramamı 3D olarak kur. Ölçülere ve fotoğraflara bak, sonucu fotoğraflarla karşılaştır. Bitince tarayıcıda aç ve bana göster.</div>
+<button type="button" data-copy="p1">Kopyala</button> <span class="ok" aria-live="polite"></span>
+<p style="margin-top:14px">İlk sonuç kaba olabilir. Bu normal, asıl güzelleşme sonraki adımda.</p>
+
+<h2 id="duzelt">4. Ne istediğini söyle</h2>
+<p>Ekrana bak, gözüne takılanı yaz. Her seferinde bir iki şey iste.</p>
+<div class="prompt sm" id="p2">Pencerenin yanındaki duvar fotoğraftakinden kısa duruyor, düzelt. Koltuğu kaldır, odayı onsuz görmek istiyorum. Sonra yeni hâlini göster.</div>
+<button type="button" data-copy="p2">Kopyala</button> <span class="ok" aria-live="polite"></span>
+
+<h2 id="paylas">5. Sitene koy, linkini at</h2>
+<figure><p class="lab">Son hâli</p><p class="ttl">Üstten bakış</p><img src="img/ust.jpg" alt="3D ofisin üstten görünümü" loading="lazy"></figure>
+<p>Çıkan şey bir web sayfası. Siten varsa oraya, yoksa ücretsiz bir adrese koydurabilirsin:</p>
+<div class="prompt sm" id="p3">Bu 3D odayı paylaşabileceğim bir web sayfasına çevir. İçinde sadece benim odam olsun, örnek ofis olmasın. Ham tarama dosyalarını ve orijinal fotoğrafları koyma. Yayınlamadan önce sayfada ne göründüğünü bana göster, sonra adım adım nereye yükleyeceğimi anlat.</div>
+<button type="button" data-copy="p3">Kopyala</button> <span class="ok" aria-live="polite"></span>
+<p style="margin-top:14px">Yayınlamadan önce bir kez gez. Aile fotoğrafı, belge ya da adres görünüyorsa kaldırt. Ev başkasınınsa önce ondan izin al.</p>
+
+<h2>Sen ne için kullanırsın?</h2>
+<ul><li><b>Emlakçı:</b> ilana gezilebilen ev ekle.</li><li><b>Mimar:</b> yenileyeceğin yerin mevcut hâlini müşterine gezdir.</li><li><b>Mimarlık öğrencisi:</b> seçtiğin mekânı sunumda 3D anlat.</li><li><b>Kafe sahibi:</b> yenilemeden önce masaların yerini dene.</li><li><b>Yeni eve taşınan:</b> koltuk sığıyor mu, bak.</li></ul>
+
+<h2 id="sorular">Sık sorulanlar</h2>
+<details><summary>Telefonum iPhone Pro değil, ne yapayım?</summary><p>Örnek ofisi yine gezebilirsin. Taramak için LiDAR'lı bir iPhone Pro ya da iPad Pro gerekiyor, bir tanıdığından ödünç alabilirsin. Uygulama, başka cihazda yapılmış taramayı LiDAR'sız cihazda da açıyor.</p></details>
+<details><summary>Tek tuşla mı oluyor?</summary><p>Hayır. Tarama kolay, 3D kurma kısmında yapay zekâyla birkaç tur konuşuyorsun. Projenin kendi sayfası da bunu böyle anlatıyor.</p></details>
+<details><summary>Ücretsiz mi?</summary><p>Uygulama ve proje ücretsiz. Kullandığın yapay zekâ aracının üyeliği ayrı.</p></details>
+<details><summary>Ölçülere güvenebilir miyim?</summary><p>Fikir vermek için iyi. Mobilya almadan ya da tadilata başlamadan önce metreyle bir daha ölç.</p></details>
+
+<h2>Devamı için</h2>
+<p>Sen hangi mekânı taramak isterdin? Videonun altına yaz.</p>
+<div class="icons">
+<div><img src="img/takip.png" alt="">Devamı için takip et</div>
+<div><img src="img/gonder.png" alt="">İhtiyacı olan birine gönder</div>
+</div>
+
+<hr>
+<p class="note" style="margin-top:16px">Bilgiler 29 Aralık 2026'da <a href="https://github.com/wesbos/3d-model-anything">projenin GitHub sayfasından</a> ve App Store sayfasından derlendi. 3D ofis ve uygulama görüntüleri Wes Bos'un projesinden. Bu rehber onun resmi sayfası değil. Menü adları zamanla değişebilir.</p>
+<p class="note"><a href="../gizlilik.html">Gizlilik ve ölçüm</a> · <a href="#" id="tercih">Ölçüm tercihimi değiştir</a></p>
+</main>
+<script>{document.querySelectorAll('button[data-copy]').forEach(b=>{const o=b.nextElementSibling;
+b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(document.getElementById(b.dataset.copy).textContent);o.textContent='Kopyalandı'}catch(e){o.textContent='Metni seçip kopyalayabilirsin'}})});
+document.getElementById('tercih').addEventListener('click',e=>{e.preventDefault();window.olcumTercihiSifirla&&window.olcumTercihiSifirla()})}</script>
+<script src="../assets/onay.js"></script>
+</body></html>
