@@ -40,6 +40,13 @@
       "source": "./paketler/video-paketi",
       "description": "Video çeken ve kurgulayanlar için: Reels senaryosu, kurgu planı, altyazı ve açıklama.",
       "category": "productivity"
+    },
+    {
+      "name": "dertles",
+      "displayName": "Dertleş",
+      "source": "./paketler/dertles",
+      "description": "Dertleşirken sana otomatik hak vermez: önce dinler, sonra iki tarafa eşit bakar.",
+      "category": "productivity"
     }
   ]
 }

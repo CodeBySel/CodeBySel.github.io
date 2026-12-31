@@ -1,0 +1,17 @@
+{
+  "name": "dertles",
+  "displayName": "Dertleş",
+  "version": "1.0.0",
+  "description": "Dertleşirken sana otomatik hak vermez: önce dinler, sonra iki tarafa eşit bakar.",
+  "author": {
+    "name": "codebysel",
+    "url": "https://codebysel.github.io"
+  },
+  "homepage": "https://codebysel.github.io/dertles/",
+  "license": "MIT",
+  "keywords": [
+    "turkce",
+    "iliski",
+    "dertlesme"
+  ]
+}
